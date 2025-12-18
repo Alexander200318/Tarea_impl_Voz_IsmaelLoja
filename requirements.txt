@@ -1,0 +1,10 @@
+
+streamlit
+
+textblob
+
+deep-translator
+
+streamlit-mic-recorder
+
+nltk
